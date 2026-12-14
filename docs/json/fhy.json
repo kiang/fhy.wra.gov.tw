@@ -11,8 +11,8 @@
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
                 "result": 3,
-                "phenomenonTime": "2026-12-14T22:54:44+08:00",
-                "transferTime": "2026-12-14T22:55:48+08:00",
+                "phenomenonTime": "2026-12-14T23:03:44+08:00",
+                "transferTime": "2026-12-14T23:05:42+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "10010",
@@ -88,9 +88,9 @@
                 "address": "游東村7號旁",
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
-                "result": 3.1,
-                "phenomenonTime": "2026-12-14T22:52:34+08:00",
-                "transferTime": "2026-12-14T22:55:18+08:00",
+                "result": 3,
+                "phenomenonTime": "2026-12-14T23:01:34+08:00",
+                "transferTime": "2026-12-14T23:05:24+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "10010",
@@ -114,9 +114,9 @@
                 "address": "東石村東石市區",
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
-                "result": 3.1,
-                "phenomenonTime": "2026-12-14T22:53:39+08:00",
-                "transferTime": "2026-12-14T22:55:48+08:00",
+                "result": 3.2,
+                "phenomenonTime": "2026-12-14T23:02:39+08:00",
+                "transferTime": "2026-12-14T23:05:38+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "10010",
@@ -186,6 +186,32 @@
         {
             "type": "Feature",
             "properties": {
+                "authority": "Operator-415",
+                "stationID": "83e5c41e-4bd2-4737-8e50-93baa928bc16",
+                "stationName": "學甲區-中洲國小旁(編號79)",
+                "address": "中洲國小",
+                "sensorType": "壓力式",
+                "unitOfMeasurement": "cm",
+                "result": 0.1,
+                "phenomenonTime": "2026-12-14T23:00:00+08:00",
+                "transferTime": "2026-12-14T23:05:48+08:00",
+                "toBeConfirm": true,
+                "isCulvert": false,
+                "cityCode": "67",
+                "townCode": "6701300",
+                "dataSource": "IoT-Sensor"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.159798,
+                    23.246893
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "authority": "Operator-414",
                 "stationID": "cf9104f4-f71c-4225-b2e5-dcc2b9099e91",
                 "stationName": "溪口鄉溪北村",
@@ -213,40 +239,14 @@
             "type": "Feature",
             "properties": {
                 "authority": "Operator-414",
-                "stationID": "02b5abca-d5ef-4fcd-bf7a-064b579a0fdd",
-                "stationName": "布袋鎮東港里埔仔厝A站",
-                "address": "東港里埔仔厝224-8號前",
-                "sensorType": "壓力式",
-                "unitOfMeasurement": "cm",
-                "result": 3,
-                "phenomenonTime": "2026-12-14T22:54:40+08:00",
-                "transferTime": "2026-12-14T22:55:56+08:00",
-                "toBeConfirm": true,
-                "isCulvert": false,
-                "cityCode": "10010",
-                "townCode": "1001003",
-                "dataSource": "IoT-Sensor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.19353,
-                    23.37097
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "authority": "Operator-414",
                 "stationID": "ca8e8c05-3b6f-4e98-b8ef-eaddb952f493",
                 "stationName": "義竹鄉後鎮村後鎮",
                 "address": "後鎮村83號旁",
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
                 "result": 3,
-                "phenomenonTime": "2026-12-14T22:53:55+08:00",
-                "transferTime": "2026-12-14T22:55:53+08:00",
+                "phenomenonTime": "2026-12-14T23:02:55+08:00",
+                "transferTime": "2026-12-14T23:05:47+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "10010",
@@ -270,9 +270,9 @@
                 "address": "永靈宮附近",
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
-                "result": 3.2,
-                "phenomenonTime": "2026-12-14T22:53:22+08:00",
-                "transferTime": "2026-12-14T22:55:49+08:00",
+                "result": 3.1,
+                "phenomenonTime": "2026-12-14T23:02:22+08:00",
+                "transferTime": "2026-12-14T23:05:47+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "10010",
@@ -290,32 +290,6 @@
         {
             "type": "Feature",
             "properties": {
-                "authority": "Operator-414",
-                "stationID": "f5d3dc0d-e075-4e58-b5d6-2993f17c4e20",
-                "stationName": "CYC120太保市安仁里橋子頭社區",
-                "address": "安仁里橋子頭社區",
-                "sensorType": "壓力式",
-                "unitOfMeasurement": "cm",
-                "result": 3,
-                "phenomenonTime": "2026-12-14T22:52:28+08:00",
-                "transferTime": "2026-12-14T22:55:56+08:00",
-                "toBeConfirm": true,
-                "isCulvert": false,
-                "cityCode": "10010",
-                "townCode": "1001001",
-                "dataSource": "IoT-Sensor"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.315505,
-                    23.449703
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "authority": "Operator-5",
                 "stationID": "6ae8e148-70b4-4261-9f42-ff28002285fd",
                 "stationName": "108I003育人路733巷",
@@ -323,8 +297,8 @@
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
                 "result": 1.6,
-                "phenomenonTime": "2026-12-14T21:59:34+08:00",
-                "transferTime": "2026-12-14T22:05:50+08:00",
+                "phenomenonTime": "2026-12-14T23:00:06+08:00",
+                "transferTime": "2026-12-14T23:05:51+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "10020",
@@ -342,26 +316,26 @@
         {
             "type": "Feature",
             "properties": {
-                "authority": "Operator-425",
-                "stationID": "7bc5dfd7-7b11-40dc-99c2-5eca3d05e937",
-                "stationName": "西浦頭201號前",
-                "address": "西浦頭201號前",
+                "authority": "Operator-414",
+                "stationID": "71346408-fd23-4aab-b53a-7f4501ad53fa",
+                "stationName": "CYC214布袋興中里布袋漁港 (60戶社區)",
+                "address": "布袋興中里布袋漁港 (60戶社區)",
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
-                "result": 0.1,
-                "phenomenonTime": "2026-12-14T22:50:00+08:00",
-                "transferTime": "2026-12-14T22:56:01+08:00",
+                "result": 0.3,
+                "phenomenonTime": "2026-12-14T23:03:02+08:00",
+                "transferTime": "2026-12-14T23:05:50+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
-                "cityCode": "9020",
-                "townCode": "902004",
+                "cityCode": "10010",
+                "townCode": "1001003",
                 "dataSource": "IoT-Sensor"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    118.32143,
-                    24.46305
+                    120.15872,
+                    23.382847
                 ]
             }
         },
@@ -375,8 +349,8 @@
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
                 "result": 1,
-                "phenomenonTime": "2026-12-14T22:50:00+08:00",
-                "transferTime": "2026-12-14T22:56:05+08:00",
+                "phenomenonTime": "2026-12-14T23:00:00+08:00",
+                "transferTime": "2026-12-14T23:05:51+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "9020",
@@ -401,8 +375,8 @@
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
                 "result": 0.4,
-                "phenomenonTime": "2026-12-14T22:50:00+08:00",
-                "transferTime": "2026-12-14T22:56:06+08:00",
+                "phenomenonTime": "2026-12-14T23:00:00+08:00",
+                "transferTime": "2026-12-14T23:05:51+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "9020",
@@ -426,9 +400,9 @@
                 "address": "威濟廟前",
                 "sensorType": "壓力式",
                 "unitOfMeasurement": "cm",
-                "result": 2.5,
-                "phenomenonTime": "2026-12-14T22:50:00+08:00",
-                "transferTime": "2026-12-14T22:56:06+08:00",
+                "result": 2.4,
+                "phenomenonTime": "2026-12-14T23:00:00+08:00",
+                "transferTime": "2026-12-14T23:05:51+08:00",
                 "toBeConfirm": true,
                 "isCulvert": false,
                 "cityCode": "9020",
